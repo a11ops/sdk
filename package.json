@@ -1,6 +1,6 @@
 {
   "name": "@a11ops/sdk",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Official Node.js SDK for a11ops - Push notification infrastructure for critical alerts with log monitoring",
   "main": "src/index.js",
   "types": "src/index.d.ts",
