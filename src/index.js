@@ -1,5 +1,6 @@
 const axios = require('axios');
 const A11opsLogMonitoring = require('./log-monitoring');
+const { version } = require('../package.json');
 
 class A11ops {
   constructor(apiKey, options = {}) {
@@ -22,7 +23,7 @@ class A11ops {
       timeout: this.timeout,
       headers: {
         'Content-Type': 'application/json',
-        'User-Agent': '@a11ops/sdk/1.2.0'
+        'User-Agent': `@a11ops/sdk/${version}`
       }
     });
 

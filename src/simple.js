@@ -2,6 +2,7 @@ const axios = require('axios');
 const fs = require('fs');
 const path = require('path');
 const os = require('os');
+const { version } = require('../package.json');
 
 class SimpleA11ops {
   constructor() {
@@ -17,7 +18,7 @@ class SimpleA11ops {
       timeout: 30000,
       headers: {
         'Content-Type': 'application/json',
-        'User-Agent': '@a11ops/sdk/1.2.0'
+        'User-Agent': `@a11ops/sdk/${version}`
       }
     });
   }
